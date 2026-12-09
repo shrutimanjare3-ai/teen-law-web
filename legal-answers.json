@@ -1,0 +1,47 @@
+{
+  "money|refund": {
+    "law": "Consumer Protection Act, 2019",
+    "explanation": "Buyers can seek a refund, replacement or compensation for defective goods, deficient services or unfair trade practices.",
+    "steps": [
+      "Keep the bill, warranty card and photos of the defect.",
+      "Request a refund or replacement in writing and note the date.",
+      "If refused, file on e-Daakhil or call the National Consumer Helpline at 1915."
+    ]
+  },
+  "money|loan": {
+    "law": "RBI Fair Practices Code; Bharatiya Nyaya Sanhita, 2023",
+    "explanation": "Recovery agents may recover dues only through lawful means. Threats or harassment are not permitted.",
+    "steps": [
+      "Save messages, call logs and recordings.",
+      "Ask the lender for its grievance officer.",
+      "Report threats to the RBI complaint system or call 112."
+    ]
+  },
+  "money|fraud": {
+    "law": "Bharatiya Nyaya Sanhita, 2023; Information Technology Act, 2000",
+    "explanation": "Online fraud is a criminal offence. Reporting quickly improves the chance of freezing or recovering funds.",
+    "steps": [
+      "Call 1930 immediately.",
+      "Report on cybercrime.gov.in and inform your bank.",
+      "Keep screenshots, transaction IDs and the suspect's UPI ID."
+    ]
+  },
+  "education|ragging": {
+    "law": "UGC Regulations on Ragging, 2009",
+    "explanation": "Ragging is prohibited and can be a criminal offence.",
+    "steps": [
+      "Contact the institution's anti-ragging committee.",
+      "Report at antiragging.in.",
+      "Call 112 if there is immediate danger."
+    ]
+  },
+  "digital|threats": {
+    "law": "Bharatiya Nyaya Sanhita, 2023; Information Technology Act, 2000",
+    "explanation": "Online threats, harassment and stalking are offences.",
+    "steps": [
+      "Save screenshots and profile links.",
+      "Block the person after saving evidence.",
+      "Report on cybercrime.gov.in or call 112."
+    ]
+  }
+}
